@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: infallible-bhaskara-f6f0393b63-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: infallible-bhaskara-f6f0393b63
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
